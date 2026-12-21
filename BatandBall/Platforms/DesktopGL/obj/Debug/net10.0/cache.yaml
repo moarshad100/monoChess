@@ -1,0 +1,69 @@
+Content/Fonts/Score.xnb:
+  contentRoot: Content
+  shouldBuild: true
+  importer: !Microsoft.Xna.Framework.Content.Pipeline.FontDescriptionImporter
+    version: 3.8.6.1
+  processor: !Microsoft.Xna.Framework.Content.Pipeline.Processors.FontDescriptionProcessor
+    premultiplyAlpha: true
+    textureFormat: Compressed
+    version: 3.8.6.1
+  compressContent: false
+  graphicsProfile: HiDef
+  dependencies:
+    Fonts/Score.spritefont: 2026-12-21T09:50:03.8722259Z
+  outputs:
+    Content/Fonts/Score.xnb: 2026-12-21T10:01:02.4576491Z
+Content/ball.xnb:
+  contentRoot: Content
+  shouldBuild: true
+  importer: !Microsoft.Xna.Framework.Content.Pipeline.TextureImporter
+    version: 3.8.6.1
+  processor: !Microsoft.Xna.Framework.Content.Pipeline.Processors.TextureProcessor
+    colorKeyColor: 255,0,255,255
+    colorKeyEnabled: true
+    generateMipmaps: false
+    premultiplyAlpha: true
+    resizeToPowerOfTwo: false
+    makeSquare: false
+    textureFormat: Color
+    version: 3.8.6.1
+  compressContent: false
+  graphicsProfile: HiDef
+  dependencies:
+    ball.png: 2026-12-21T09:42:46.0972889Z
+  outputs:
+    Content/ball.xnb: 2026-12-21T10:01:02.5019807Z
+Content/bat.xnb:
+  contentRoot: Content
+  shouldBuild: true
+  importer: !Microsoft.Xna.Framework.Content.Pipeline.TextureImporter
+    version: 3.8.6.1
+  processor: !Microsoft.Xna.Framework.Content.Pipeline.Processors.TextureProcessor
+    colorKeyColor: 255,0,255,255
+    colorKeyEnabled: true
+    generateMipmaps: false
+    premultiplyAlpha: true
+    resizeToPowerOfTwo: false
+    makeSquare: false
+    textureFormat: Color
+    version: 3.8.6.1
+  compressContent: false
+  graphicsProfile: HiDef
+  dependencies:
+    bat.png: 2026-12-21T09:42:43.2742267Z
+  outputs:
+    Content/bat.xnb: 2026-12-21T10:01:02.5118985Z
+Content/hit.xnb:
+  contentRoot: Content
+  shouldBuild: true
+  importer: !Microsoft.Xna.Framework.Content.Pipeline.WavImporter
+    version: 3.8.6.1
+  processor: !Microsoft.Xna.Framework.Content.Pipeline.Processors.SoundEffectProcessor
+    quality: Best
+    version: 3.8.6.1
+  compressContent: false
+  graphicsProfile: HiDef
+  dependencies:
+    hit.wav: 2026-12-21T09:42:47.1494370Z
+  outputs:
+    Content/hit.xnb: 2026-12-21T10:01:02.8499223Z

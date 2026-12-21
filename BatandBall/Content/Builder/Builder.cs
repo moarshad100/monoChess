@@ -67,6 +67,10 @@ public class Builder : ContentBuilder
         //        Scale = 100.0f
         //    }
         // );
+        content.Include("bat.png");
+        content.Include("ball.png");
+        content.Include("hit.wav");
+        content.Include("Fonts/Score.spritefont");
 
         return content;
     }
