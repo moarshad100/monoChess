@@ -59,7 +59,7 @@ public class Game1 : Microsoft.Xna.Framework.Game
 #endif
 
         // TODO: Add your update logic here
-
+//just checking git
         KeyboardState keyboard = Keyboard.GetState();
         float elapsed = (float)gameTime.ElapsedGameTime.TotalSeconds;
         Rectangle screen = GraphicsDevice.Viewport.Bounds;
