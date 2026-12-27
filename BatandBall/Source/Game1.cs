@@ -1,3 +1,4 @@
+using System;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
@@ -47,6 +48,10 @@ public class Game1 : Microsoft.Xna.Framework.Game
         _leftBat = new Vector2(20,batY);
         _rightBat = new Vector2(screen.Width - 20 - _batTexture.Width,batY);
 
+        ResetBall(1);
+
+
+
     }
 
     protected override void Update(GameTime gameTime)
@@ -59,7 +64,7 @@ public class Game1 : Microsoft.Xna.Framework.Game
 #endif
 
         // TODO: Add your update logic here
-//just checking git
+
         KeyboardState keyboard = Keyboard.GetState();
         float elapsed = (float)gameTime.ElapsedGameTime.TotalSeconds;
         Rectangle screen = GraphicsDevice.Viewport.Bounds;
@@ -69,6 +74,27 @@ public class Game1 : Microsoft.Xna.Framework.Game
         _rightBat.Y += GetDirection(keyboard,Keys.Up, Keys.Down) * BatSpeed * elapsed;
         _leftBat.Y = MathHelper.Clamp(_leftBat.Y, 0 ,screen.Height - _batTexture.Height);
         _rightBat.Y = MathHelper.Clamp(_rightBat.Y, 0 ,screen.Height - _batTexture.Height);
+
+        _ballPosition += _ballVelocity * elapsed ;
+
+        //bounce the ball if it touches the top and bottom walls
+
+        if((_ballPosition.Y <0 && _ballVelocity.Y <0) || (_ballPosition.Y >screen.Height - _ballTexture.Height && _ballVelocity.Y >0))
+        {
+            _ballVelocity.Y = -_ballVelocity.Y;
+        }
+
+        if(_ballPosition.X < _ballTexture.Width)
+        {
+            ResetBall(-1);
+        }
+        else
+        if(_ballPosition.X > screen.Width)
+        {
+            ResetBall(1);
+        }
+
+
 
         base.Update(gameTime);
     }
@@ -88,6 +114,8 @@ public class Game1 : Microsoft.Xna.Framework.Game
 
         _spriteBatch.Draw(_batTexture,_leftBat, Color.White);
         _spriteBatch.Draw(_batTexture,_rightBat, Color.White);
+
+        _spriteBatch.Draw(_ballTexture,_ballPosition,Color.Blue);
        
         _spriteBatch.End();
 
@@ -106,5 +134,17 @@ public class Game1 : Microsoft.Xna.Framework.Game
         }
 
         return 0;
+    }
+
+    private void ResetBall(int direction)
+    {
+        Rectangle screen = GraphicsDevice.Viewport.Bounds;
+        _ballPosition = new Vector2(screen.Width - _ballTexture.Width,screen.Height - _ballTexture.Height)/2f;
+
+        // Start with a random vertical speed so that eacch serve is different
+
+        float verticalSpeed = (Random.Shared.NextSingle() - 0.5f) * BallSpeed;
+        _ballVelocity = new Vector2(direction * BallSpeed, verticalSpeed);
+
     }
 }
