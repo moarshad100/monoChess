@@ -17,6 +17,9 @@ public class Game1 : Microsoft.Xna.Framework.Game
     private Vector2 _leftBat;
     private Vector2 _rightBat;
 
+    private Vector2 _ballPosition;
+    private Vector2 _ballVelocity;
+
     public Game1()
     {
         _graphics = new GraphicsDeviceManager(this);

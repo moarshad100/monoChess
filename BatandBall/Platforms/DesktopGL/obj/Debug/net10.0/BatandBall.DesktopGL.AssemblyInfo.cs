@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BatandBall")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4e0e6876711bfcc91949117c41b87eb189219fbe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+76ec39366d3b5c37b42cd203071465a913ea1bfd")]
 [assembly: System.Reflection.AssemblyProductAttribute("BatandBall")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BatandBall")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
