@@ -115,7 +115,7 @@ public class Game1 : Microsoft.Xna.Framework.Game
         _spriteBatch.Draw(_batTexture,_leftBat, Color.White);
         _spriteBatch.Draw(_batTexture,_rightBat, Color.White);
 
-        _spriteBatch.Draw(_ballTexture,_ballPosition,Color.Blue);
+        _spriteBatch.Draw(_ballTexture,_ballPosition,Color.White);
        
         _spriteBatch.End();
 
@@ -146,5 +146,16 @@ public class Game1 : Microsoft.Xna.Framework.Game
         float verticalSpeed = (Random.Shared.NextSingle() - 0.5f) * BallSpeed;
         _ballVelocity = new Vector2(direction * BallSpeed, verticalSpeed);
 
+    }
+
+    private static Rectangle GetBounds(Vector2 position,Texture2D texture)
+    {
+        return new Rectangle((int)position.X,(int)position.Y, texture.Width ,texture.Height);
+    }
+
+    private void HitBall(Vector2 bat)
+    {
+        
+        
     }
 }
